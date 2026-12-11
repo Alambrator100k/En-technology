@@ -388,6 +388,7 @@
     theme: 'en_theme',
     fs: 'en_fs',
     motion: 'en_motion',
+    font: 'en_font',
     quiz: 'en_quiz',
     best: 'en_best'
   };
@@ -458,6 +459,25 @@
     var fs = store.get(LS.fs, 16);
     document.documentElement.style.setProperty('--fs', fs + 'px');
     $$('#segFs button').forEach(function (b) { b.classList.toggle('on', Number(b.getAttribute('data-fs')) === Number(fs)); });
+  }
+  var FONTS = {
+    segoe: "'Segoe UI', Tahoma, sans-serif",
+    tahoma: 'Tahoma, sans-serif',
+    arial: 'Arial, Helvetica, sans-serif',
+    verdana: 'Verdana, Tahoma, sans-serif',
+    naskh: "'Noto Naskh Arabic', 'Traditional Arabic', serif",
+    trad: "'Traditional Arabic', 'Times New Roman', serif",
+    majalla: "'Sakkal Majalla', Tahoma, sans-serif",
+    dubai: "Dubai, 'Segoe UI', Tahoma, sans-serif",
+    mono: "'Courier New', monospace",
+    system: "system-ui, -apple-system, 'Segoe UI', sans-serif"
+  };
+  function applyFont() {
+    var f = store.get(LS.font, 'default');
+    var root = document.documentElement;
+    if (FONTS[f]) root.style.setProperty('--font-ar', FONTS[f]);
+    else root.style.removeProperty('--font-ar');
+    $$('#segFont button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-font') === f); });
   }
   function applyMotion() {
     var m = store.get(LS.motion, 'on');
@@ -886,7 +906,6 @@
       if (glossFilter !== 'all' && g.cat !== glossFilter) return;
       out += '<div class="gloss-card"><div class="word"><b>' + g.w + '</b>' +
         '<span style="font-family:var(--font-ar);font-size:12.5px;color:var(--muted)">' + (g.p || '') + '</span>' +
-        (g.ipa ? '<span class="pron">' + g.ipa + '</span>' : '') +
         '<button class="speak-btn" data-say="' + g.w.replace(/"/g, '&quot;') + '" aria-label="اسمع النطق">' +
         '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4.7 6.6 8H3v8h3.6L11 19.3z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>' +
         '</div><div class="ar">' + g.ar + '</div>' +
@@ -1221,6 +1240,7 @@
     paintProgress();
     applyTheme();
     applyFontSize();
+    applyFont();
     applyMotion();
     buildSearchIndex();
 
@@ -1231,6 +1251,14 @@
       if ($('#sidebar').classList.contains('open')) closeNav(); else openNav();
     });
     $('#navOverlay').addEventListener('click', closeNav);
+    var closeBtn = $('#closeNavBtn');
+    if (closeBtn) closeBtn.addEventListener('click', closeNav);
+    $('#sidebar').addEventListener('click', function (e) {
+      if (e.target.closest('a')) closeNav();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && $('#sidebar').classList.contains('open')) closeNav();
+    });
 
     $('#settingsBtn').addEventListener('click', function () {
       $('#settingsSheet').classList.add('open');
@@ -1250,6 +1278,10 @@
     $('#segFs').addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
       store.set(LS.fs, Number(b.getAttribute('data-fs'))); applyFontSize();
+    });
+    $('#segFont').addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      store.set(LS.font, b.getAttribute('data-font')); applyFont();
     });
     $('#segMotion').addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
