@@ -11,10 +11,10 @@ window.EN_VIEWS[1] = `
 <table>
 <thead><tr><th>الكلمة</th><th>عدد الحروف</th><th>النطق</th><th>عدد الأصوات</th></tr></thead>
 <tbody>
-<tr><td><span class="en">cat</span></td><td>3</td><td>كات <span class="pron">/kæt/</span></td><td>3</td></tr>
-<tr><td><span class="en">eight</span></td><td>5</td><td>يهت <span class="pron">/eɪt/</span></td><td>2</td></tr>
-<tr><td><span class="en">enough</span></td><td>6</td><td>إنَف <span class="pron">/ɪˈnʌf/</span></td><td>4</td></tr>
-<tr><td><span class="en">knife</span></td><td>5</td><td>نايف <span class="pron">/naɪf/</span></td><td>3</td></tr>
+<tr><td><span class="en">cat</span></td><td>3</td><td>كات</td><td>3</td></tr>
+<tr><td><span class="en">eight</span></td><td>5</td><td>يهت</td><td>2</td></tr>
+<tr><td><span class="en">enough</span></td><td>6</td><td>إنَف</td><td>4</td></tr>
+<tr><td><span class="en">knife</span></td><td>5</td><td>نايف</td><td>3</td></tr>
 </tbody>
 </table>
 </div>
@@ -24,34 +24,34 @@ window.EN_VIEWS[1] = `
 <p>كل حرف له اسم (زي ما بتقول «باء، تاء» بالعربي)، وله صوت بيطلع منه جوّه الكلمات. الجدول ده فيه الاسم بالنطق الإنجليزي، والكلمة اللي بتوريك صوت الحرف.</p>
 <div class="table-wrap">
 <table>
-<thead><tr><th>الحرف</th><th>اسمه</th><th>نطق الاسم</th><th>صوته في كلمة</th></tr></thead>
+<thead><tr><th>الحرف</th><th>نطق اسمه بالعربي</th><th>صوته في كلمة</th></tr></thead>
 <tbody>
-<tr><td><span class="en">A a</span></td><td>إيه</td><td>إيه <span class="pron">/eɪ/</span></td><td><span class="en">apple</span></td></tr>
-<tr><td><span class="en">B b</span></td><td>بي</td><td>بي <span class="pron">/biː/</span></td><td><span class="en">book</span></td></tr>
-<tr><td><span class="en">C c</span></td><td>سي</td><td>سي <span class="pron">/siː/</span></td><td><span class="en">cat</span></td></tr>
-<tr><td><span class="en">D d</span></td><td>دي</td><td>دي <span class="pron">/diː/</span></td><td><span class="en">door</span></td></tr>
-<tr><td><span class="en">E e</span></td><td>إي</td><td>إي <span class="pron">/iː/</span></td><td><span class="en">egg</span></td></tr>
+<tr><td><span class="en">A a</span></td><td>إيه</td><td><span class="en">apple</span></td></tr>
+<tr><td><span class="en">B b</span></td><td>بي</td><td><span class="en">book</span></td></tr>
+<tr><td><span class="en">C c</span></td><td>سي</td><td><span class="en">cat</span></td></tr>
+<tr><td><span class="en">D d</span></td><td>دي</td><td><span class="en">door</span></td></tr>
+<tr><td><span class="en">E e</span></td><td>إي</td><td><span class="en">egg</span></td></tr>
 <tr><td><span class="en">F f</span></td><td>إف</td><td><span class="en">/ef/</span></td><td><span class="en">fish</span></td></tr>
-<tr><td><span class="en">G g</span></td><td>جي</td><td>جي <span class="pron">/dʒiː/</span></td><td><span class="en">go</span></td></tr>
-<tr><td><span class="en">H h</span></td><td>إيتش</td><td>إيتش <span class="pron">/eɪtʃ/</span></td><td><span class="en">hand</span></td></tr>
-<tr><td><span class="en">I i</span></td><td>آي</td><td>آي <span class="pron">/aɪ/</span></td><td><span class="en">sit</span></td></tr>
-<tr><td><span class="en">J j</span></td><td>جيه</td><td>جيه <span class="pron">/dʒeɪ/</span></td><td><span class="en">job</span></td></tr>
-<tr><td><span class="en">K k</span></td><td>كيه</td><td>كيه <span class="pron">/keɪ/</span></td><td><span class="en">key</span></td></tr>
+<tr><td><span class="en">G g</span></td><td>جي</td><td><span class="en">go</span></td></tr>
+<tr><td><span class="en">H h</span></td><td>إيتش</td><td><span class="en">hand</span></td></tr>
+<tr><td><span class="en">I i</span></td><td>آي</td><td><span class="en">sit</span></td></tr>
+<tr><td><span class="en">J j</span></td><td>جيه</td><td><span class="en">job</span></td></tr>
+<tr><td><span class="en">K k</span></td><td>كيه</td><td><span class="en">key</span></td></tr>
 <tr><td><span class="en">L l</span></td><td>إل</td><td><span class="en">/el/</span></td><td><span class="en">look</span></td></tr>
 <tr><td><span class="en">M m</span></td><td>إم</td><td><span class="en">/em/</span></td><td><span class="en">man</span></td></tr>
 <tr><td><span class="en">N n</span></td><td>إن</td><td><span class="en">/en/</span></td><td><span class="en">name</span></td></tr>
-<tr><td><span class="en">O o</span></td><td>أو</td><td><span class="en">ۆ <span class="pron">/əʊ/</span></span></td><td><span class="en">hot</span></td></tr>
-<tr><td><span class="en">P p</span></td><td>پي</td><td>پي <span class="pron">/piː/</span></td><td><span class="en">pen</span></td></tr>
-<tr><td><span class="en">Q q</span></td><td>كيو</td><td>كيو <span class="pron">/kjuː/</span></td><td><span class="en">question</span></td></tr>
-<tr><td><span class="en">R r</span></td><td>آر</td><td>آر <span class="pron">/ɑːr/</span></td><td><span class="en">red</span></td></tr>
+<tr><td><span class="en">O o</span></td><td>أو</td><td><span class="en">ۆ</span></td><td><span class="en">hot</span></td></tr>
+<tr><td><span class="en">P p</span></td><td>پي</td><td><span class="en">pen</span></td></tr>
+<tr><td><span class="en">Q q</span></td><td>كيو</td><td><span class="en">question</span></td></tr>
+<tr><td><span class="en">R r</span></td><td>آر</td><td><span class="en">red</span></td></tr>
 <tr><td><span class="en">S s</span></td><td>إس</td><td><span class="en">/es/</span></td><td><span class="en">sun</span></td></tr>
-<tr><td><span class="en">T t</span></td><td>تي</td><td>تي <span class="pron">/tiː/</span></td><td><span class="en">time</span></td></tr>
-<tr><td><span class="en">U u</span></td><td>يو</td><td>يو <span class="pron">/juː/</span></td><td><span class="en">cup</span></td></tr>
-<tr><td><span class="en">V v</span></td><td>ڤي</td><td>ڤي <span class="pron">/viː/</span></td><td><span class="en">very</span></td></tr>
-<tr><td><span class="en">W w</span></td><td>دَبِليو</td><td>دَبِليو <span class="pron">/ˈdʌbəljuː/</span></td><td><span class="en">water</span></td></tr>
+<tr><td><span class="en">T t</span></td><td>تي</td><td><span class="en">time</span></td></tr>
+<tr><td><span class="en">U u</span></td><td>يو</td><td><span class="en">cup</span></td></tr>
+<tr><td><span class="en">V v</span></td><td>ڤي</td><td><span class="en">very</span></td></tr>
+<tr><td><span class="en">W w</span></td><td>دَبِليو</td><td><span class="en">water</span></td></tr>
 <tr><td><span class="en">X x</span></td><td>إكس</td><td><span class="en">/eks/</span></td><td><span class="en">box</span></td></tr>
-<tr><td><span class="en">Y y</span></td><td>واي</td><td>واي <span class="pron">/waɪ/</span></td><td><span class="en">yes</span></td></tr>
-<tr><td><span class="en">Z z</span></td><td>زد / زي</td><td>/zed/ · زي <span class="pron">/ziː/</span></td><td><span class="en">zero</span></td></tr>
+<tr><td><span class="en">Y y</span></td><td>واي</td><td><span class="en">yes</span></td></tr>
+<tr><td><span class="en">Z z</span></td><td>/zed/ · زي</td><td><span class="en">zero</span></td></tr>
 </tbody>
 </table>
 </div>
@@ -60,7 +60,7 @@ window.EN_VIEWS[1] = `
 <h2 id="s3">٣. متحرك وساكن</h2>
 <p>الحروف الـ26 مقسومة مجموعتين:</p>
 <ul>
-<li><strong>الحروف المتحركة (Vowels):</strong> خمسة بس — <span class="en">a, e, i, o, u</span>. وهي الحروف اللي منها بيطلع الصوت المفتوح اللي بيخلي الكلمة مسموعة. حرف <span class="en">y</span> بيسموه «نصف متحرك» لأنه ساعات بيشتغل شغل المتحرك: في <span class="en">city</span> بينطق /i/، وفي <span class="en">my</span> بينطق آي <span class="pron">/aɪ/</span>.</li>
+<li><strong>الحروف المتحركة (Vowels):</strong> خمسة بس — <span class="en">a, e, i, o, u</span>. وهي الحروف اللي منها بيطلع الصوت المفتوح اللي بيخلي الكلمة مسموعة. حرف <span class="en">y</span> بيسموه «نصف متحرك» لأنه ساعات بيشتغل شغل المتحرك: في <span class="en">city</span> بينطق /i/، وفي <span class="en">my</span> بينطق آي.</li>
 <li><strong>الحروف الساكنة (Consonants):</strong> الباقي، 21 حرف. مش بتطلع لوحدها، لازم معاها حركة: <span class="en">b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, z</span>.</li>
 </ul>
 <figure class="fig">
@@ -115,7 +115,7 @@ window.EN_VIEWS[1] = `
     <text x="36" y="152" text-anchor="start">حرف متحرك (vowel) — 5 حروف</text>
     <rect x="240" y="140" width="14" height="14" rx="3" fill="var(--surface-2)" stroke="var(--line-2)"/>
     <text x="262" y="152" text-anchor="start">حرف ساكن (consonant) — 21 حرف</text>
-    <text x="14" y="182" text-anchor="start">y ساعات بيشتغل شغل الحرف المتحرك: city = سِتي <span class="pron">/ˈsɪti/</span> · my = ماي <span class="pron">/maɪ/</span></text>
+    <text x="14" y="182" text-anchor="start">y ساعات بيشتغل شغل الحرف المتحرك: city = سِتي · my = ماي</text>
   </g>
 </svg>
 <figcaption>الأبجدية كاملة في سطرين. المتحرك خمسة بس، والباقي ساكن.</figcaption>
@@ -158,10 +158,10 @@ window.EN_VIEWS[1] = `
 <thead><tr><th>الحرف</th><th>الصوت الأول</th><th>الصوت التاني</th><th>القاعدة</th></tr></thead>
 <tbody>
 <tr><td><span class="en">c</span></td><td><span class="en">cat /k/</span></td><td><span class="en">city /s/</span></td><td>قبل <span class="en">e, i, y</span> بتنطق /s/</td></tr>
-<tr><td><span class="en">g</span></td><td><span class="en">go /g/</span></td><td>giant ج <span class="pron">/dʒ/</span></td><td>قبل <span class="en">e, i, y</span> غالبًا ج <span class="pron">/dʒ/</span> — بس فيه شواذ: <span class="en">get, give, girl</span></td></tr>
+<tr><td><span class="en">g</span></td><td><span class="en">go /g/</span></td><td>giant ج</td><td>قبل <span class="en">e, i, y</span> غالبًا ج — بس فيه شواذ: <span class="en">get, give, girl</span></td></tr>
 <tr><td><span class="en">s</span></td><td><span class="en">sun /s/</span></td><td><span class="en">is /z/</span></td><td>بين حركتين أو في نهاية جمع بعد صوت مجهور بتنطق /z/</td></tr>
-<tr><td><span class="en">a</span></td><td>cat ا <span class="pron">/æ/</span></td><td><span class="en">cake إيه <span class="pron">/eɪ/</span> · car ا <span class="pron">/ɑː/</span></span></td><td>المقطع المقفول بيقصر الصوت، والمفتوح بيطوّله (درس ٢ و٣)</td></tr>
-<tr><td><span class="en">y</span></td><td><span class="en">yes /j/</span></td><td>city /i/ · my آي <span class="pron">/aɪ/</span></td><td>في أول الكلمة ساكن، وفي آخرها بيعمل شغل المتحرك</td></tr>
+<tr><td><span class="en">a</span></td><td>cat ا</td><td><span class="en">cake إيه · car ا</span></td><td>المقطع المقفول بيقصر الصوت، والمفتوح بيطوّله (درس ٢ و٣)</td></tr>
+<tr><td><span class="en">y</span></td><td><span class="en">yes /j/</span></td><td>city /i/ · my آي</td><td>في أول الكلمة ساكن، وفي آخرها بيعمل شغل المتحرك</td></tr>
 </tbody>
 </table>
 </div>
@@ -173,12 +173,12 @@ window.EN_VIEWS[1] = `
 <table>
 <thead><tr><th>الحرف الصامت</th><th>أمثلة</th><th>النطق</th></tr></thead>
 <tbody>
-<tr><td><span class="en">k</span> قبل <span class="en">n</span></td><td><span class="en">knife, know, knee</span></td><td><span class="en">نايف <span class="pron">/naɪf/</span> نۆ <span class="pron">/nəʊ/</span> ني <span class="pron">/niː/</span></span></td></tr>
-<tr><td><span class="en">w</span> قبل <span class="en">r</span></td><td><span class="en">write, wrong</span></td><td><span class="en">رايت <span class="pron">/raɪt/</span> رونج <span class="pron">/rɒŋ/</span></span></td></tr>
-<tr><td><span class="en">h</span> في أول بعض الكلمات</td><td><span class="en">hour, honest</span></td><td><span class="en">آوَر <span class="pron">/ˈaʊə/</span> ونِست <span class="pron">/ˈɒnɪst/</span></span></td></tr>
-<tr><td><span class="en">b</span> قبل <span class="en">t</span> أو في آخر <span class="en">mb</span></td><td><span class="en">doubt, comb</span></td><td><span class="en">داوت <span class="pron">/daʊt/</span> كۆم <span class="pron">/kəʊm/</span></span></td></tr>
-<tr><td><span class="en">t</span> في <span class="en">-sten</span></td><td><span class="en">listen, castle</span></td><td><span class="en">لِسِن <span class="pron">/ˈlɪsn/</span> كاسِل <span class="pron">/ˈkɑːsl/</span></span></td></tr>
-<tr><td><span class="en">l</span> قبل <span class="en">k</span> أو <span class="en">f</span></td><td><span class="en">talk, half</span></td><td><span class="en">توك <span class="pron">/tɔːk/</span> هاف <span class="pron">/hɑːf/</span></span></td></tr>
+<tr><td><span class="en">k</span> قبل <span class="en">n</span></td><td><span class="en">knife, know, knee</span></td><td><span class="en">نايف نۆ ني</span></td></tr>
+<tr><td><span class="en">w</span> قبل <span class="en">r</span></td><td><span class="en">write, wrong</span></td><td><span class="en">رايت رونج</span></td></tr>
+<tr><td><span class="en">h</span> في أول بعض الكلمات</td><td><span class="en">hour, honest</span></td><td><span class="en">آوَر ونِست</span></td></tr>
+<tr><td><span class="en">b</span> قبل <span class="en">t</span> أو في آخر <span class="en">mb</span></td><td><span class="en">doubt, comb</span></td><td><span class="en">داوت كۆم</span></td></tr>
+<tr><td><span class="en">t</span> في <span class="en">-sten</span></td><td><span class="en">listen, castle</span></td><td><span class="en">لِسِن كاسِل</span></td></tr>
+<tr><td><span class="en">l</span> قبل <span class="en">k</span> أو <span class="en">f</span></td><td><span class="en">talk, half</span></td><td><span class="en">توك هاف</span></td></tr>
 </tbody>
 </table>
 </div>
@@ -186,10 +186,10 @@ window.EN_VIEWS[1] = `
 
 <h2 id="s6">٦. تدريب محلول</h2>
 <p>دي أسئلة زي اللي بتيجي في الامتحان. فكّر الأول، وبعدين افتح الإجابة.</p>
-<details class="bank-item"><summary><span class="src">١</span><span class="qt">كلمة <span class="en">through</span> فيها كم صوت؟ (الحروف 7)</span></summary><div class="ans"><b>3 أصوات:</b> ث <span class="pron">/θ/</span> /r/ و <span class="pron">/uː/</span> ← ثرو <span class="pron">/θruː/</span>. سبع حروف طلعت تلات أصوات، لأن <span class="en">th</span> صوت واحد و<span class="en">ough</span> صوت واحد.</div></details>
-<details class="bank-item"><summary><span class="src">٢</span><span class="qt">إزاي ننطق <span class="en">g</span> في <span class="en">gym</span>؟</span></summary><div class="ans"><b>ج <span class="pron">/dʒ/</span></b> زي الجيم المصرية في «جميل». لأن <span class="en">g</span> جه قبل <span class="en">y</span>.</div></details>
-<details class="bank-item"><summary><span class="src">٣</span><span class="qt">فين الحرف الصامت في <span class="en">know</span> و<span class="en">comb</span>؟</span></summary><div class="ans"><b>know:</b> الـ<span class="en">k</span> صامتة ← نۆ <span class="pron">/nəʊ/</span>. <b>comb:</b> الـ<span class="en">b</span> صامتة ← كۆم <span class="pron">/kəʊm/</span>.</div></details>
-<details class="bank-item"><summary><span class="src">٤</span><span class="qt">ليه بنقول <span class="en">an hour</span> ومش <span class="en">a hour</span>؟</span></summary><div class="ans">لأن <span class="en">hour</span> بتبدأ بصوت متحرك (آو <span class="pron">/aʊ/</span>) والـ<span class="en">h</span> مش منطوقة، والقاعدة بتتبع <b>الصوت</b> مش الحرف.</div></details>
+<details class="bank-item"><summary><span class="src">١</span><span class="qt">كلمة <span class="en">through</span> فيها كم صوت؟ (الحروف 7)</span></summary><div class="ans"><b>3 أصوات:</b> ث /r/ و ← ثرو. سبع حروف طلعت تلات أصوات، لأن <span class="en">th</span> صوت واحد و<span class="en">ough</span> صوت واحد.</div></details>
+<details class="bank-item"><summary><span class="src">٢</span><span class="qt">إزاي ننطق <span class="en">g</span> في <span class="en">gym</span>؟</span></summary><div class="ans"><b>ج</b> زي الجيم المصرية في «جميل». لأن <span class="en">g</span> جه قبل <span class="en">y</span>.</div></details>
+<details class="bank-item"><summary><span class="src">٣</span><span class="qt">فين الحرف الصامت في <span class="en">know</span> و<span class="en">comb</span>؟</span></summary><div class="ans"><b>know:</b> الـ<span class="en">k</span> صامتة ← نۆ. <b>comb:</b> الـ<span class="en">b</span> صامتة ← كۆم.</div></details>
+<details class="bank-item"><summary><span class="src">٤</span><span class="qt">ليه بنقول <span class="en">an hour</span> ومش <span class="en">a hour</span>؟</span></summary><div class="ans">لأن <span class="en">hour</span> بتبدأ بصوت متحرك (آو) والـ<span class="en">h</span> مش منطوقة، والقاعدة بتتبع <b>الصوت</b> مش الحرف.</div></details>
 <details class="bank-item"><summary><span class="src">٥</span><span class="qt">صنّف: <span class="en">table, eat, yellow, music</span> — مين فيهم فيه حرف بيعمل شغل المتحرك؟</span></summary><div class="ans"><b>yellow</b> — الـ<span class="en">y</span> في أوله ساكن (/j/). لكن في <span class="en">city, happy, my</span> الـ<span class="en">y</span> بيعمل شغل المتحرك.</div></details>
 
 <h2 id="s7">٧. الخلاصة</h2>
@@ -225,31 +225,31 @@ window.EN_VIEWS[2] = `
 <h2 id="s2">٢. تقطيع كلمة خطوة بخطوة</h2>
 <p>خد كلمة <span class="en">computer</span>. امشي بالترتيب:</p>
 <ol>
-<li>اقراها الأول كوحدة: <span class="en">computer</span> — كُمپيوتَر <span class="pron">/kəmˈpjuːtə/</span>.</li>
-<li>حدّد الحركات المنطوقة: <span class="en">o</span> ← ِ <span class="pron">/ə/</span>، <span class="en">u</span> ← يو <span class="pron">/juː/</span>، <span class="en">e</span> ← ِ <span class="pron">/ə/</span>. تلات حركات.</li>
+<li>اقراها الأول كوحدة: <span class="en">computer</span> — كُمپيوتَر.</li>
+<li>حدّد الحركات المنطوقة: <span class="en">o</span> ← ِ، <span class="en">u</span> ← يو، <span class="en">e</span> ← ِ. تلات حركات.</li>
 <li>اقفل كل مقطع بحركة: <span class="en">com | pu | ter</span>.</li>
-<li>انطق كل مقطع لوحده: <span class="en">com</span> كُم <span class="pron">/kəm/</span> — <span class="en">pu</span> پيو <span class="pron">/pjuː/</span> — <span class="en">ter</span> تِ <span class="pron">/tə/</span>.</li>
+<li>انطق كل مقطع لوحده: <span class="en">com</span> كُم — <span class="en">pu</span> پيو — <span class="en">ter</span> تِ.</li>
 <li>وصّلهم: <span class="en">com-pu-ter</span>. وبكده تقراها حتى لو أول مرة تشوفها.</li>
 </ol>
 <figure class="fig">
 <div class="fig-label">شكل ١ — تقطيع الكلمة زي البلوكات</div>
 <svg viewBox="0 0 700 230" role="img" aria-label="كلمة computer مقسمة إلى ثلاثة مقاطع">
-  <text x="350" y="30" text-anchor="middle" font-size="17" fill="var(--ink)" class="en-t">computer = كُمپيوتَر <span class="pron">/kəmˈpjuːtə/</span></text>
+  <text x="350" y="30" text-anchor="middle" font-size="17" fill="var(--ink)" class="en-t">computer = كُمپيوتَر</text>
   <g>
     <rect x="60" y="60" width="180" height="70" rx="10" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
     <text x="150" y="100" text-anchor="middle" font-size="24" fill="var(--accent)" class="en-t">com</text>
-    <text x="150" y="122" text-anchor="middle" font-size="12" fill="var(--muted)" class="en-t">كُم <span class="pron">/kəm/</span></text>
-    <text x="150" y="158" text-anchor="middle" font-size="13" fill="var(--muted)">مقطع ١ · حركة ِ <span class="pron">/ə/</span></text>
+    <text x="150" y="122" text-anchor="middle" font-size="12" fill="var(--muted)" class="en-t">كُم</text>
+    <text x="150" y="158" text-anchor="middle" font-size="13" fill="var(--muted)">مقطع ١ · حركة ِ</text>
 
     <rect x="260" y="60" width="180" height="70" rx="10" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
     <text x="350" y="100" text-anchor="middle" font-size="24" fill="var(--accent)" class="en-t">pu</text>
-    <text x="350" y="122" text-anchor="middle" font-size="12" fill="var(--muted)" class="en-t">پيو <span class="pron">/pjuː/</span></text>
-    <text x="350" y="158" text-anchor="middle" font-size="13" fill="var(--muted)">مقطع ٢ · حركة و <span class="pron">/uː/</span></text>
+    <text x="350" y="122" text-anchor="middle" font-size="12" fill="var(--muted)" class="en-t">پيو</text>
+    <text x="350" y="158" text-anchor="middle" font-size="13" fill="var(--muted)">مقطع ٢ · حركة و</text>
 
     <rect x="460" y="60" width="180" height="70" rx="10" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
     <text x="550" y="100" text-anchor="middle" font-size="24" fill="var(--accent)" class="en-t">ter</text>
-    <text x="550" y="122" text-anchor="middle" font-size="12" fill="var(--muted)" class="en-t">تِ <span class="pron">/tə/</span></text>
-    <text x="550" y="158" text-anchor="middle" font-size="13" fill="var(--muted)">مقطع ٣ · حركة ِ <span class="pron">/ə/</span></text>
+    <text x="550" y="122" text-anchor="middle" font-size="12" fill="var(--muted)" class="en-t">تِ</text>
+    <text x="550" y="158" text-anchor="middle" font-size="13" fill="var(--muted)">مقطع ٣ · حركة ِ</text>
   </g>
   <line x1="240" y1="95" x2="260" y2="95" stroke="var(--line-2)" stroke-width="2"/>
   <line x1="440" y1="95" x2="460" y2="95" stroke="var(--line-2)" stroke-width="2"/>
@@ -264,12 +264,12 @@ window.EN_VIEWS[2] = `
 <table>
 <thead><tr><th>الكلمة</th><th>الشكل</th><th>النطق</th><th>المعنى</th></tr></thead>
 <tbody>
-<tr><td><span class="en">cat</span></td><td>C-V-C</td><td>كات <span class="pron">/kæt/</span></td><td>قطة</td></tr>
-<tr><td><span class="en">dog</span></td><td>C-V-C</td><td>دوج <span class="pron">/dɒɡ/</span></td><td>كلب</td></tr>
-<tr><td><span class="en">sit</span></td><td>C-V-C</td><td>سِت <span class="pron">/sɪt/</span></td><td>يقعد</td></tr>
+<tr><td><span class="en">cat</span></td><td>C-V-C</td><td>كات</td><td>قطة</td></tr>
+<tr><td><span class="en">dog</span></td><td>C-V-C</td><td>دوج</td><td>كلب</td></tr>
+<tr><td><span class="en">sit</span></td><td>C-V-C</td><td>سِت</td><td>يقعد</td></tr>
 <tr><td><span class="en">pen</span></td><td>C-V-C</td><td><span class="en">/pen/</span></td><td>قلم</td></tr>
-<tr><td><span class="en">run</span></td><td>C-V-C</td><td>رَن <span class="pron">/rʌn/</span></td><td>يجري</td></tr>
-<tr><td><span class="en">map</span></td><td>C-V-C</td><td>ماپ <span class="pron">/mæp/</span></td><td>خريطة</td></tr>
+<tr><td><span class="en">run</span></td><td>C-V-C</td><td>رَن</td><td>يجري</td></tr>
+<tr><td><span class="en">map</span></td><td>C-V-C</td><td>ماپ</td><td>خريطة</td></tr>
 </tbody>
 </table>
 </div>
@@ -278,10 +278,10 @@ window.EN_VIEWS[2] = `
 <table>
 <thead><tr><th>كلمة قصيرة</th><th>+ e صامتة</th><th>الفرق في النطق</th></tr></thead>
 <tbody>
-<tr><td><span class="en">hat</span> هات <span class="pron">/hæt/</span> قبعة</td><td><span class="en">hate</span> هيت <span class="pron">/heɪt/</span> يكره</td><td>الحركة اتطوّلت من ا <span class="pron">/æ/</span> لـإيه <span class="pron">/eɪ/</span></td></tr>
-<tr><td><span class="en">kit</span> كِت <span class="pron">/kɪt/</span> عُدّة</td><td><span class="en">kite</span> كايت <span class="pron">/kaɪt/</span> طيّارة ورق</td><td>من ِ <span class="pron">/ɪ/</span> لـآي <span class="pron">/aɪ/</span></td></tr>
-<tr><td><span class="en">not</span> نوت <span class="pron">/nɒt/</span> مش</td><td><span class="en">note</span> نۆت <span class="pron">/nəʊt/</span> ملاحظة</td><td>من و <span class="pron">/ɒ/</span> لـۆ <span class="pron">/əʊ/</span></td></tr>
-<tr><td><span class="en">cut</span> كَت <span class="pron">/kʌt/</span> يقطع</td><td><span class="en">cute</span> كيوت <span class="pron">/kjuːt/</span> لطيف</td><td>من َ <span class="pron">/ʌ/</span> لـيو <span class="pron">/juː/</span></td></tr>
+<tr><td><span class="en">hat</span> هات قبعة</td><td><span class="en">hate</span> هيت يكره</td><td>الحركة اتطوّلت من ا لـإيه</td></tr>
+<tr><td><span class="en">kit</span> كِت عُدّة</td><td><span class="en">kite</span> كايت طيّارة ورق</td><td>من ِ لـآي</td></tr>
+<tr><td><span class="en">not</span> نوت مش</td><td><span class="en">note</span> نۆت ملاحظة</td><td>من و لـۆ</td></tr>
+<tr><td><span class="en">cut</span> كَت يقطع</td><td><span class="en">cute</span> كيوت لطيف</td><td>من َ لـيو</td></tr>
 </tbody>
 </table>
 </div>
@@ -301,13 +301,13 @@ window.EN_VIEWS[2] = `
 </table>
 </div>
 <p>وفي كلمات بتتغير وظيفتها حسب النبرة، زي <span class="en">record</span>:</p>
-<p class="ex">RE-cord (اسم: سِجل) رِكورد <span class="pron">/rɪˈkɔːd/</span> <span class="ar">النبرة على الأول</span></p>
-<p class="ex">re-CORD (فعل: يسجّل) رِكورد <span class="pron">/rɪˈkɔːd/</span> <span class="ar">النبرة على التاني</span></p>
+<p class="ex">RE-cord (اسم: سِجل) رِكورد <span class="ar">النبرة على الأول</span></p>
+<p class="ex">re-CORD (فعل: يسجّل) رِكورد <span class="ar">النبرة على التاني</span></p>
 
 <h2 id="s5">٥. تدريب محلول</h2>
-<details class="bank-item"><summary><span class="src">١</span><span class="qt">كم مقطع في <span class="en">beautiful</span>؟</span></summary><div class="ans"><b>3 مقاطع:</b> <span class="en">beau-ti-ful</span> بيوتِفُل <span class="pron">/ˈbjuːtɪfl/</span>. النبرة على الأول.</div></details>
-<details class="bank-item"><summary><span class="src">٢</span><span class="qt">ليه <span class="en">hop</span> و<span class="en">hope</span> بيختلفوا في النطق رغم إنهم فرق حرف واحد؟</span></summary><div class="ans">لأن الـ<span class="en">e</span> الأخيرة صامتة لكنها طوّلت الحركة: <span class="en">hop</span> هوپ <span class="pron">/hɒp/</span> قصيرة، <span class="en">hope</span> هۆپ <span class="pron">/həʊp/</span> طويلة.</div></details>
-<details class="bank-item"><summary><span class="src">٣</span><span class="qt">اقرا: <span class="en">mechanization</span> — كم مقطع؟</span></summary><div class="ans"><b>5 مقاطع:</b> <span class="en">me-cha-ni-za-tion</span> مِكَنيزِيشِن <span class="pron">/ˌmekənaɪˈzeɪʃn/</span>. كلمة مهمة في مواد الكلية.</div></details>
+<details class="bank-item"><summary><span class="src">١</span><span class="qt">كم مقطع في <span class="en">beautiful</span>؟</span></summary><div class="ans"><b>3 مقاطع:</b> <span class="en">beau-ti-ful</span> بيوتِفُل. النبرة على الأول.</div></details>
+<details class="bank-item"><summary><span class="src">٢</span><span class="qt">ليه <span class="en">hop</span> و<span class="en">hope</span> بيختلفوا في النطق رغم إنهم فرق حرف واحد؟</span></summary><div class="ans">لأن الـ<span class="en">e</span> الأخيرة صامتة لكنها طوّلت الحركة: <span class="en">hop</span> هوپ قصيرة، <span class="en">hope</span> هۆپ طويلة.</div></details>
+<details class="bank-item"><summary><span class="src">٣</span><span class="qt">اقرا: <span class="en">mechanization</span> — كم مقطع؟</span></summary><div class="ans"><b>5 مقاطع:</b> <span class="en">me-cha-ni-za-tion</span> مِكَنيزِيشِن. كلمة مهمة في مواد الكلية.</div></details>
 <details class="bank-item"><summary><span class="src">٤</span><span class="qt">صنّف: <span class="en">book, water, engineering, cat</span> — مين كلمة CVC؟</span></summary><div class="ans"><b>cat</b> (ساكن-متحرك-ساكن). <span class="en">book</span> فيها <span class="en">oo</span> = صوت واحد طويل، مش CVC بسيطة.</div></details>
 
 <h2 id="s6">٦. الخلاصة</h2>
@@ -331,64 +331,64 @@ window.EN_VIEWS[3] = `
     <g>
       <rect x="20" y="20" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="100" y="45" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">sh</text>
-      <text x="100" y="67" text-anchor="middle" fill="var(--ink-2)" class="en-t">ship شيپ <span class="pron">/ʃɪp/</span></text>
+      <text x="100" y="67" text-anchor="middle" fill="var(--ink-2)" class="en-t">ship شيپ</text>
     </g>
     <g>
       <rect x="196" y="20" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="276" y="45" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">ch</text>
-      <text x="276" y="67" text-anchor="middle" fill="var(--ink-2)" class="en-t">chair تشير <span class="pron">/tʃeə/</span></text>
+      <text x="276" y="67" text-anchor="middle" fill="var(--ink-2)" class="en-t">chair تشير</text>
     </g>
     <g>
       <rect x="372" y="20" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="452" y="45" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">th</text>
-      <text x="452" y="67" text-anchor="middle" fill="var(--ink-2)" class="en-t">think ثينك <span class="pron">/θɪŋk/</span></text>
+      <text x="452" y="67" text-anchor="middle" fill="var(--ink-2)" class="en-t">think ثينك</text>
     </g>
     <g>
       <rect x="548" y="20" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="628" y="45" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">ph</text>
-      <text x="628" y="67" text-anchor="middle" fill="var(--ink-2)" class="en-t">phone فۆن <span class="pron">/fəʊn/</span></text>
+      <text x="628" y="67" text-anchor="middle" fill="var(--ink-2)" class="en-t">phone فۆن</text>
     </g>
 
     <g>
       <rect x="20" y="96" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="100" y="121" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">oo</text>
-      <text x="100" y="143" text-anchor="middle" fill="var(--ink-2)" class="en-t">book ُ <span class="pron">/ʊ/</span> · food و <span class="pron">/uː/</span></text>
+      <text x="100" y="143" text-anchor="middle" fill="var(--ink-2)" class="en-t">book ُ · food و</text>
     </g>
     <g>
       <rect x="196" y="96" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="276" y="121" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">ee</text>
-      <text x="276" y="143" text-anchor="middle" fill="var(--ink-2)" class="en-t">see سي <span class="pron">/siː/</span></text>
+      <text x="276" y="143" text-anchor="middle" fill="var(--ink-2)" class="en-t">see سي</text>
     </g>
     <g>
       <rect x="372" y="96" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="452" y="121" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">ai</text>
-      <text x="452" y="143" text-anchor="middle" fill="var(--ink-2)" class="en-t">rain رين <span class="pron">/reɪn/</span></text>
+      <text x="452" y="143" text-anchor="middle" fill="var(--ink-2)" class="en-t">rain رين</text>
     </g>
     <g>
       <rect x="548" y="96" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="628" y="121" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">oa</text>
-      <text x="628" y="143" text-anchor="middle" fill="var(--ink-2)" class="en-t">road رۆد <span class="pron">/rəʊd/</span></text>
+      <text x="628" y="143" text-anchor="middle" fill="var(--ink-2)" class="en-t">road رۆد</text>
     </g>
 
     <g>
       <rect x="20" y="172" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="100" y="197" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">ng</text>
-      <text x="100" y="219" text-anchor="middle" fill="var(--ink-2)" class="en-t">sing سينج <span class="pron">/sɪŋ/</span></text>
+      <text x="100" y="219" text-anchor="middle" fill="var(--ink-2)" class="en-t">sing سينج</text>
     </g>
     <g>
       <rect x="196" y="172" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="276" y="197" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">ck</text>
-      <text x="276" y="219" text-anchor="middle" fill="var(--ink-2)" class="en-t">back باك <span class="pron">/bæk/</span></text>
+      <text x="276" y="219" text-anchor="middle" fill="var(--ink-2)" class="en-t">back باك</text>
     </g>
     <g>
       <rect x="372" y="172" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="452" y="197" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">qu</text>
-      <text x="452" y="219" text-anchor="middle" fill="var(--ink-2)" class="en-t">quick كوِك <span class="pron">/kwɪk/</span></text>
+      <text x="452" y="219" text-anchor="middle" fill="var(--ink-2)" class="en-t">quick كوِك</text>
     </g>
     <g>
       <rect x="548" y="172" width="160" height="60" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
       <text x="628" y="197" text-anchor="middle" font-size="20" fill="var(--accent)" class="en-t">wh</text>
-      <text x="628" y="219" text-anchor="middle" fill="var(--ink-2)" class="en-t">what ووت <span class="pron">/wɒt/</span></text>
+      <text x="628" y="219" text-anchor="middle" fill="var(--ink-2)" class="en-t">what ووت</text>
     </g>
   </g>
   <text x="20" y="268" font-size="13" fill="var(--muted)">كل خانة: الحرفين + كلمة مثال + النطق. لو حفظت الخانات دي، تقدر تقرا أغلب الكلمات الجديدة.</text>
@@ -402,8 +402,8 @@ window.EN_VIEWS[3] = `
 <table>
 <thead><tr><th>الصوت</th><th>أمثلة</th><th>إزاي تطلعه</th></tr></thead>
 <tbody>
-<tr><td>ث <span class="pron">/θ/</span> خفيف</td><td><span class="en">think, three, month, thanks</span></td><td>طرف لسانك بين سنانك، واطلع هوا من غير صوت</td></tr>
-<tr><td>ذ <span class="pron">/ð/</span> ثقيل</td><td><span class="en">this, that, the, they, brother</span></td><td>نفس الوضع بس مع اهتزاز — زي «ذ»</td></tr>
+<tr><td>ث خفيف</td><td><span class="en">think, three, month, thanks</span></td><td>طرف لسانك بين سنانك، واطلع هوا من غير صوت</td></tr>
+<tr><td>ذ ثقيل</td><td><span class="en">this, that, the, they, brother</span></td><td>نفس الوضع بس مع اهتزاز — زي «ذ»</td></tr>
 </tbody>
 </table>
 </div>
@@ -415,12 +415,12 @@ window.EN_VIEWS[3] = `
 <table>
 <thead><tr><th>المجموعة</th><th>الصوت</th><th>أمثلة</th></tr></thead>
 <tbody>
-<tr><td><span class="en">ee · ea</span></td><td>إي <span class="pron">/iː/</span></td><td><span class="en">see, tree, tea, read</span></td></tr>
-<tr><td><span class="en">oo</span></td><td><span class="en">و <span class="pron">/uː/</span> أو ُ <span class="pron">/ʊ/</span></span></td><td><span class="en">food و <span class="pron">/uː/</span> · book ُ <span class="pron">/ʊ/</span></span></td></tr>
-<tr><td><span class="en">ai · ay</span></td><td>إيه <span class="pron">/eɪ/</span></td><td><span class="en">rain, day, play</span></td></tr>
-<tr><td><span class="en">oa · ow</span></td><td><span class="en">ۆ <span class="pron">/əʊ/</span></span></td><td><span class="en">road, boat, know</span></td></tr>
-<tr><td><span class="en">ou · ow</span></td><td>آو <span class="pron">/aʊ/</span></td><td><span class="en">out, house, now</span></td></tr>
-<tr><td><span class="en">oi · oy</span></td><td>أوي <span class="pron">/ɔɪ/</span></td><td><span class="en">coin, boy</span></td></tr>
+<tr><td><span class="en">ee · ea</span></td><td>إي</td><td><span class="en">see, tree, tea, read</span></td></tr>
+<tr><td><span class="en">oo</span></td><td><span class="en">و أو ُ</span></td><td><span class="en">food و · book ُ</span></td></tr>
+<tr><td><span class="en">ai · ay</span></td><td>إيه</td><td><span class="en">rain, day, play</span></td></tr>
+<tr><td><span class="en">oa · ow</span></td><td><span class="en">ۆ</span></td><td><span class="en">road, boat, know</span></td></tr>
+<tr><td><span class="en">ou · ow</span></td><td>آو</td><td><span class="en">out, house, now</span></td></tr>
+<tr><td><span class="en">oi · oy</span></td><td>أوي</td><td><span class="en">coin, boy</span></td></tr>
 <tr><td><span class="en">ar · er · ir · or · ur</span></td><td>حركة + r</td><td><span class="en">car, her, girl, for, turn</span></td></tr>
 </tbody>
 </table>
@@ -436,24 +436,24 @@ window.EN_VIEWS[3] = `
 </ol>
 <p>جرّب على كلمة من موادك: <span class="en">mechanization</span></p>
 <ol>
-<li>مجموعة <span class="en">ch</span> = /k/ هنا (كلمة يونانية الأصل)، و<span class="en">tion</span> = شن <span class="pron">/ʃn/</span>.</li>
+<li>مجموعة <span class="en">ch</span> = /k/ هنا (كلمة يونانية الأصل)، و<span class="en">tion</span> = شن.</li>
 <li>التقطيع: <span class="en">me-cha-ni-za-tion</span> — خمس مقاطع.</li>
-<li>النبرة على <span class="en">za</span>: مِكَنيزِيشِن <span class="pron">/ˌmekənaɪˈzeɪʃn/</span>.</li>
+<li>النبرة على <span class="en">za</span>: مِكَنيزِيشِن.</li>
 </ol>
 
 <h2 id="s5">٥. تدريب محلول</h2>
-<details class="bank-item"><summary><span class="src">١</span><span class="qt">إزاي تنطق <span class="en">ch</span> في <span class="en">machine</span>؟</span></summary><div class="ans"><b>ش <span class="pron">/ʃ/</span></b> زي الشين: مَشين <span class="pron">/məˈʃiːn/</span>. الـ<span class="en">ch</span> مش دايمًا تش <span class="pron">/tʃ/</span>.</div></details>
-<details class="bank-item"><summary><span class="src">٢</span><span class="qt">فين الصوت الطويل في <span class="en">book</span> و<span class="en">food</span>؟</span></summary><div class="ans"><span class="en">book</span> فيها ُ <span class="pron">/ʊ/</span> قصيرة، و<span class="en">food</span> فيها و <span class="pron">/uː/</span> طويلة. نفس المجموعة، صوتين مختلفين — لازم تسمعها.</div></details>
-<details class="bank-item"><summary><span class="src">٣</span><span class="qt">اقرا: <span class="en">technology</span> — فين الـ<span class="en">ch</span>؟</span></summary><div class="ans">الـ<span class="en">ch</span> هنا بتنطق /k/: تكنولوجي <span class="pron">/tekˈnɒlədʒi/</span>. لاحظ إن <span class="en">ch</span> قبل <span class="en">n</span> غالبًا /k/.</div></details>
-<details class="bank-item"><summary><span class="src">٤</span><span class="qt">ليه <span class="en">phone</span> فيها <span class="en">ph</span>؟</span></summary><div class="ans">لأنها كلمة أصلها يوناني، والـ<span class="en">ph</span> بتنطق /f/: فۆن <span class="pron">/fəʊn/</span>. نفس الحكاية في <span class="en">physics, graph, photo</span>.</div></details>
+<details class="bank-item"><summary><span class="src">١</span><span class="qt">إزاي تنطق <span class="en">ch</span> في <span class="en">machine</span>؟</span></summary><div class="ans"><b>ش</b> زي الشين: مَشين. الـ<span class="en">ch</span> مش دايمًا تش.</div></details>
+<details class="bank-item"><summary><span class="src">٢</span><span class="qt">فين الصوت الطويل في <span class="en">book</span> و<span class="en">food</span>؟</span></summary><div class="ans"><span class="en">book</span> فيها ُ قصيرة، و<span class="en">food</span> فيها و طويلة. نفس المجموعة، صوتين مختلفين — لازم تسمعها.</div></details>
+<details class="bank-item"><summary><span class="src">٣</span><span class="qt">اقرا: <span class="en">technology</span> — فين الـ<span class="en">ch</span>؟</span></summary><div class="ans">الـ<span class="en">ch</span> هنا بتنطق /k/: تكنولوجي. لاحظ إن <span class="en">ch</span> قبل <span class="en">n</span> غالبًا /k/.</div></details>
+<details class="bank-item"><summary><span class="src">٤</span><span class="qt">ليه <span class="en">phone</span> فيها <span class="en">ph</span>؟</span></summary><div class="ans">لأنها كلمة أصلها يوناني، والـ<span class="en">ph</span> بتنطق /f/: فۆن. نفس الحكاية في <span class="en">physics, graph, photo</span>.</div></details>
 
 <h2 id="s6">٦. الخلاصة</h2>
 <div class="rule-box"><span class="lbl">اللي لازم تخرج بيه</span>
 <ul>
 <li>حرفين = صوت واحد في مجموعات كتير: <span class="en">sh, ch, th, ph, oo, ee, ai, oa, ng, ck, qu, wh</span>.</li>
-<li><span class="en">th</span> ليها صوتين: ث <span class="pron">/θ/</span> في <span class="en">think</span> وذ <span class="pron">/ð/</span> في <span class="en">this</span>.</li>
+<li><span class="en">th</span> ليها صوتين: ث في <span class="en">think</span> وذ في <span class="en">this</span>.</li>
 <li>مجموعات الحركات بتطوّل الصوت: <span class="en">ee, ea, ai, oa</span>.</li>
-<li>الـ<span class="en">ch</span> مش دايمًا تش <span class="pron">/tʃ/</span>: ساعات /k/ (<span class="en">technology</span>) وساعات ش <span class="pron">/ʃ/</span> (<span class="en">machine</span>).</li>
+<li>الـ<span class="en">ch</span> مش دايمًا تش: ساعات /k/ (<span class="en">technology</span>) وساعات ش (<span class="en">machine</span>).</li>
 <li>اقرا الكلمة بمجموعاتها ومقاطعها، مش حرف حرف.</li>
 </ul>
 </div>
@@ -770,14 +770,14 @@ window.EN_VIEWS[6] = `
 <table>
 <thead><tr><th>الأداة</th><th>الاستخدام</th><th>مثال</th></tr></thead>
 <tbody>
-<tr><td><span class="en">a</span></td><td>نكرة، مفرد، يبدأ بصوت ساكن</td><td><span class="en">a book · a university</span> (الـu صوتها يو <span class="pron">يو <span class="pron">/juː/</span></span>)</td></tr>
+<tr><td><span class="en">a</span></td><td>نكرة، مفرد، يبدأ بصوت ساكن</td><td><span class="en">a book · a university</span> (الـu صوتها يو)</td></tr>
 <tr><td><span class="en">an</span></td><td>نكرة، مفرد، يبدأ بصوت متحرك</td><td><span class="en">an apple · an hour</span> (الـh صامتة)</td></tr>
 <tr><td><span class="en">the</span></td><td>معروف للسامع، أو فريد</td><td><span class="en">the sun · the report I sent you</span></td></tr>
 <tr><td>مفيش أداة</td><td>جمع نكرة أو اسم غير معدود</td><td><span class="en">Books are useful. · Water is life.</span></td></tr>
 </tbody>
 </table>
 </div>
-<div class="note"><span class="lbl">a ولا an؟</span><p>القاعدة على <strong>الصوت</strong> مش الحرف: <span class="en">a university</span> (لأن النطق يو <span class="pron">يو <span class="pron">/juː/</span></span> ساكن) و<span class="en">an hour</span> (لأن الـh صامتة).</p></div>
+<div class="note"><span class="lbl">a ولا an؟</span><p>القاعدة على <strong>الصوت</strong> مش الحرف: <span class="en">a university</span> (لأن النطق يو ساكن) و<span class="en">an hour</span> (لأن الـh صامتة).</p></div>
 
 <h2 id="s5">٥. this و these</h2>
 <div class="table-wrap">
@@ -795,7 +795,7 @@ window.EN_VIEWS[6] = `
 <h2 id="s6">٦. تدريب محلول</h2>
 <details class="bank-item"><summary><span class="src">١</span><span class="qt">جمع <span class="en">factory</span> و<span class="en">day</span></span></summary><div class="ans"><span class="en">factories</span> (ساكن + y) و<span class="en">days</span> (متحرك + y).</div></details>
 <details class="bank-item"><summary><span class="src">٢</span><span class="qt">صحّح: <span class="en">I need some informations about the course.</span></span></summary><div class="ans"><span class="en">I need some information about the course.</span> — information غير معدود.</div></details>
-<details class="bank-item"><summary><span class="src">٣</span><span class="qt">a ولا an: <span class="en">___ engineer</span> / <span class="en">___ European country</span></span></summary><div class="ans"><span class="en">an engineer</span> (صوت متحرك) / <span class="en">a European country</span> (النطق يوررِپيِن <span class="pron">يوررِپيِن <span class="pron">/jʊərəˈpiːən/</span></span> يبدأ بساكن).</div></details>
+<details class="bank-item"><summary><span class="src">٣</span><span class="qt">a ولا an: <span class="en">___ engineer</span> / <span class="en">___ European country</span></span></summary><div class="ans"><span class="en">an engineer</span> (صوت متحرك) / <span class="en">a European country</span> (النطق يوررِپيِن يبدأ بساكن).</div></details>
 <details class="bank-item"><summary><span class="src">٤</span><span class="qt">اختار: <span class="en">These machines (is / are) new.</span></span></summary><div class="ans"><span class="en">are</span> — لأن <span class="en">these machines</span> جمع.</div></details>
 
 <h2 id="s7">٧. الخلاصة</h2>
@@ -996,34 +996,34 @@ window.EN_VIEWS[8] = `
 <table>
 <thead><tr><th>الكلمة</th><th>النطق</th><th>المعنى</th><th>وظيفتها</th></tr></thead>
 <tbody>
-<tr><td><span class="en">is</span></td><td>إز <span class="pron">إز <span class="pron">/ɪz/</span></span></td><td>يكون</td><td>فعل <span class="en">be</span></td></tr>
-<tr><td><span class="en">nineteen</span></td><td>ناينتين <span class="pron">ناينتين <span class="pron">/naɪnˈtiːn/</span></span></td><td>تسعتاشر</td><td>عدد</td></tr>
-<tr><td><span class="en">years</span></td><td>ييرز <span class="pron">ييرز <span class="pron">/jɪəz/</span></span></td><td>سنين</td><td>اسم جمع</td></tr>
-<tr><td><span class="en">old</span></td><td>ۆلد <span class="pron">ۆلد <span class="pron">/əʊld/</span></span></td><td>قديم / عنده سن</td><td>صفة</td></tr>
-<tr><td><span class="en">lives</span></td><td>لِڤز <span class="pron">لِڤز <span class="pron">/lɪvz/</span></span></td><td>يسكن</td><td>فعل (مع he)</td></tr>
-<tr><td><span class="en">with</span></td><td>وِذ <span class="pron">وِذ <span class="pron">/wɪð/</span></span></td><td>مع</td><td>حرف جر</td></tr>
-<tr><td><span class="en">his</span></td><td>هِز <span class="pron">هِز <span class="pron">/hɪz/</span></span></td><td>بتاعه</td><td>مُحدِّد ملكية</td></tr>
-<tr><td><span class="en">family</span></td><td>فامِلي <span class="pron">فامِلي <span class="pron">/ˈfæməli/</span></span></td><td>عيلة</td><td>اسم</td></tr>
-<tr><td><span class="en">student</span></td><td>ستيودِنت <span class="pron">ستيودِنت <span class="pron">/ˈstjuːdnt/</span></span></td><td>طالب</td><td>اسم</td></tr>
-<tr><td><span class="en">Faculty</span></td><td>فاكَلتي <span class="pron">فاكَلتي <span class="pron">/ˈfækəlti/</span></span></td><td>كلية</td><td>اسم</td></tr>
-<tr><td><span class="en">Industrial</span></td><td>إندَستريَل <span class="pron">إندَستريَل <span class="pron">/ɪnˈdʌstriəl/</span></span></td><td>صناعي</td><td>صفة</td></tr>
-<tr><td><span class="en">Technology</span></td><td>تكنولوجي <span class="pron">تكنولوجي <span class="pron">/tekˈnɒlədʒi/</span></span></td><td>تكنولوجيا</td><td>اسم</td></tr>
-<tr><td><span class="en">Every</span></td><td>إڤري <span class="pron">إڤري <span class="pron">/ˈevri/</span></span></td><td>كل</td><td>مُحدِّد كمّ</td></tr>
-<tr><td><span class="en">morning</span></td><td>مورنينج <span class="pron">مورنينج <span class="pron">/ˈmɔːnɪŋ/</span></span></td><td>صباح</td><td>اسم</td></tr>
-<tr><td><span class="en">gets up</span></td><td>جِتس أَپ <span class="pron">جِتس أَپ <span class="pron">/ɡets ʌp/</span></span></td><td>يصحى من النوم</td><td>فعل مركّب</td></tr>
-<tr><td><span class="en">o'clock</span></td><td>أَكلوك <span class="pron">أَكلوك <span class="pron">/əˈklɒk/</span></span></td><td>بالظبط (للساعة)</td><td>ظرف زمن</td></tr>
-<tr><td><span class="en">goes</span></td><td>جۆز <span class="pron">جۆز <span class="pron">/ɡəʊz/</span></span></td><td>يروح</td><td>فعل (مع he)</td></tr>
-<tr><td><span class="en">by bus</span></td><td>باي بَس <span class="pron">باي بَس <span class="pron">/baɪ bʌs/</span></span></td><td>بالأتوبيس</td><td>حرف جر + اسم</td></tr>
-<tr><td><span class="en">studies</span></td><td>ستَديز <span class="pron">ستَديز <span class="pron">/ˈstʌdiz/</span></span></td><td>يدرس</td><td>فعل (مع he)</td></tr>
-<tr><td><span class="en">mechanics</span></td><td>مِكانِكس <span class="pron">مِكانِكس <span class="pron">/məˈkænɪks/</span></span></td><td>ميكانيكا</td><td>اسم</td></tr>
-<tr><td><span class="en">easy</span></td><td>إيزي <span class="pron">إيزي <span class="pron">/ˈiːzi/</span></span></td><td>سهل</td><td>صفة</td></tr>
-<tr><td><span class="en">but</span></td><td>بَت <span class="pron">بَت <span class="pron">/bʌt/</span></span></td><td>لكن</td><td>حرف ربط</td></tr>
-<tr><td><span class="en">likes</span></td><td>لايكس <span class="pron">لايكس <span class="pron">/laɪks/</span></span></td><td>يحب</td><td>فعل (مع he)</td></tr>
-<tr><td><span class="en">evening</span></td><td>إيڤنينج <span class="pron">إيڤنينج <span class="pron">/ˈiːvnɪŋ/</span></span></td><td>مساء</td><td>اسم</td></tr>
-<tr><td><span class="en">reads</span></td><td>ريدز <span class="pron">ريدز <span class="pron">/riːdz/</span></span></td><td>يقرا</td><td>فعل (مع he)</td></tr>
-<tr><td><span class="en">listens</span></td><td>لِسِنز <span class="pron">لِسِنز <span class="pron">/ˈlɪsnz/</span></span></td><td>يسمع</td><td>فعل (مع he)</td></tr>
-<tr><td><span class="en">wants</span></td><td>وونتس <span class="pron">وونتس <span class="pron">/wɒnts/</span></span></td><td>يريد</td><td>فعل (مع he)</td></tr>
-<tr><td><span class="en">engineer</span></td><td>إنجِنير <span class="pron">إنجِنير <span class="pron">/ˌendʒɪˈnɪə/</span></span></td><td>مهندس</td><td>اسم</td></tr>
+<tr><td><span class="en">is</span></td><td>إز</td><td>يكون</td><td>فعل <span class="en">be</span></td></tr>
+<tr><td><span class="en">nineteen</span></td><td>ناينتين</td><td>تسعتاشر</td><td>عدد</td></tr>
+<tr><td><span class="en">years</span></td><td>ييرز</td><td>سنين</td><td>اسم جمع</td></tr>
+<tr><td><span class="en">old</span></td><td>ۆلد</td><td>قديم / عنده سن</td><td>صفة</td></tr>
+<tr><td><span class="en">lives</span></td><td>لِڤز</td><td>يسكن</td><td>فعل (مع he)</td></tr>
+<tr><td><span class="en">with</span></td><td>وِذ</td><td>مع</td><td>حرف جر</td></tr>
+<tr><td><span class="en">his</span></td><td>هِز</td><td>بتاعه</td><td>مُحدِّد ملكية</td></tr>
+<tr><td><span class="en">family</span></td><td>فامِلي</td><td>عيلة</td><td>اسم</td></tr>
+<tr><td><span class="en">student</span></td><td>ستيودِنت</td><td>طالب</td><td>اسم</td></tr>
+<tr><td><span class="en">Faculty</span></td><td>فاكَلتي</td><td>كلية</td><td>اسم</td></tr>
+<tr><td><span class="en">Industrial</span></td><td>إندَستريَل</td><td>صناعي</td><td>صفة</td></tr>
+<tr><td><span class="en">Technology</span></td><td>تكنولوجي</td><td>تكنولوجيا</td><td>اسم</td></tr>
+<tr><td><span class="en">Every</span></td><td>إڤري</td><td>كل</td><td>مُحدِّد كمّ</td></tr>
+<tr><td><span class="en">morning</span></td><td>مورنينج</td><td>صباح</td><td>اسم</td></tr>
+<tr><td><span class="en">gets up</span></td><td>جِتس أَپ</td><td>يصحى من النوم</td><td>فعل مركّب</td></tr>
+<tr><td><span class="en">o'clock</span></td><td>أَكلوك</td><td>بالظبط (للساعة)</td><td>ظرف زمن</td></tr>
+<tr><td><span class="en">goes</span></td><td>جۆز</td><td>يروح</td><td>فعل (مع he)</td></tr>
+<tr><td><span class="en">by bus</span></td><td>باي بَس</td><td>بالأتوبيس</td><td>حرف جر + اسم</td></tr>
+<tr><td><span class="en">studies</span></td><td>ستَديز</td><td>يدرس</td><td>فعل (مع he)</td></tr>
+<tr><td><span class="en">mechanics</span></td><td>مِكانِكس</td><td>ميكانيكا</td><td>اسم</td></tr>
+<tr><td><span class="en">easy</span></td><td>إيزي</td><td>سهل</td><td>صفة</td></tr>
+<tr><td><span class="en">but</span></td><td>بَت</td><td>لكن</td><td>حرف ربط</td></tr>
+<tr><td><span class="en">likes</span></td><td>لايكس</td><td>يحب</td><td>فعل (مع he)</td></tr>
+<tr><td><span class="en">evening</span></td><td>إيڤنينج</td><td>مساء</td><td>اسم</td></tr>
+<tr><td><span class="en">reads</span></td><td>ريدز</td><td>يقرا</td><td>فعل (مع he)</td></tr>
+<tr><td><span class="en">listens</span></td><td>لِسِنز</td><td>يسمع</td><td>فعل (مع he)</td></tr>
+<tr><td><span class="en">wants</span></td><td>وونتس</td><td>يريد</td><td>فعل (مع he)</td></tr>
+<tr><td><span class="en">engineer</span></td><td>إنجِنير</td><td>مهندس</td><td>اسم</td></tr>
 </tbody>
 </table>
 </div>
