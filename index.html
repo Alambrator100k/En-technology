@@ -127,16 +127,18 @@ code, .mono {
 .app { display: flex; min-height: 100vh; }
 
 .sidebar {
-  width: var(--sidebar-w); flex: 0 0 var(--sidebar-w);
+  width: min(var(--sidebar-w), 84vw);
   background: var(--surface);
-  border-inline-end: 1px solid var(--line);
+  border-left: 1px solid var(--line);
   display: flex; flex-direction: column;
-  position: sticky; top: 0; height: 100vh;
-  z-index: 40;
+  position: fixed; top: 0; bottom: 0; right: 0; left: auto; height: 100vh;
+  transform: translateX(100%); transition: transform .22s ease;
+  z-index: 45;
 }
+.sidebar.open { transform: translateX(0); }
 
 .sidebar-head {
-  display: flex; align-items: center; gap: 10px;
+  display: flex; align-items: center; gap: 10px; justify-content: space-between;
   padding: 18px 18px 14px; border-bottom: 1px solid var(--line);
 }
 .brand-mark {
@@ -190,7 +192,7 @@ code, .mono {
 
 .nav-overlay {
   position: fixed; inset: 0; background: rgba(12, 18, 24, .45);
-  opacity: 0; pointer-events: none; transition: opacity .18s; z-index: 35;
+  opacity: 0; pointer-events: none; transition: opacity .18s; z-index: 44;
 }
 .nav-overlay.open { opacity: 1; pointer-events: auto; }
 
@@ -213,7 +215,7 @@ code, .mono {
   border: 1px solid transparent; color: var(--ink-2); cursor: pointer;
 }
 .icon-btn:hover { background: var(--bg-2); color: var(--ink); }
-.menu-btn { display: none; }
+.menu-btn { display: grid; }
 
 .search-trigger {
   display: flex; align-items: center; gap: 8px;
@@ -602,14 +604,6 @@ td .en, td .lat { display: inline; }
   .toc { display: none; }
 }
 @media (max-width: 860px) {
-  .sidebar {
-    position: fixed; inset-block: 0; inset-inline-start: 0;
-    transform: translateX(-100%); transition: transform .2s ease; height: 100vh;
-    width: min(var(--sidebar-w), 84vw); flex: 0 0 auto;
-  }
-  [dir="rtl"] .sidebar { transform: translateX(100%); inset-inline-start: 0; inset-inline-end: auto; border-inline-start: 0; border-inline-end: 1px solid var(--line); }
-  .sidebar.open { transform: none; }
-  .menu-btn { display: grid; }
   .stat-grid { grid-template-columns: repeat(2, 1fr); }
   .search-trigger { min-width: 0; flex: 1; }
   .search-trigger kbd { display: none; }
@@ -625,6 +619,18 @@ td .en, td .lat { display: inline; }
   .lesson-card .tail { display: none; }
   .crumbs { display: none; }
 }
+
+
+/* ---------- اختيار الخط ---------- */
+.fonts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.fonts button {
+  padding: 8px 10px; border-radius: var(--r-sm); cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-2);
+  font-size: 13.5px; line-height: 1.5; text-align: start; transition: border-color .15s, background .15s, color .15s;
+}
+.fonts button:hover { border-color: var(--line-2); color: var(--ink); }
+.fonts button.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+@media (max-width: 420px) { .fonts { grid-template-columns: 1fr; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
@@ -809,6 +815,7 @@ html[data-motion="off"] .reveal { opacity: 1; transform: none; transition: none;
         <b>منصة الإنجليزي</b>
         <span>ENGLISH PLATFORM</span>
       </span>
+      <button class="icon-btn" id="closeNavBtn" aria-label="إغلاق القائمة"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
     </div>
     <div class="sidebar-scroll">
       <div class="nav-group">
@@ -1057,6 +1064,23 @@ html[data-motion="off"] .reveal { opacity: 1; transform: none; transition: none;
         <button data-fs="17.5">كبير</button>
         <button data-fs="19">أكبر</button>
       </div>
+    </div>
+    <div class="setting">
+      <label>الخط</label>
+      <div class="fonts" id="segFont">
+        <button data-font="default">افتراضي — أبجد هوّز</button>
+        <button data-font="segoe" style="font-family:'Segoe UI', Tahoma, sans-serif">Segoe UI — أبجد هوّز</button>
+        <button data-font="tahoma" style="font-family:Tahoma, sans-serif">Tahoma — أبجد هوّز</button>
+        <button data-font="arial" style="font-family:Arial, Helvetica, sans-serif">Arial — أبجد هوّز</button>
+        <button data-font="verdana" style="font-family:Verdana, Tahoma, sans-serif">Verdana — أبجد هوّز</button>
+        <button data-font="naskh" style="font-family:'Noto Naskh Arabic', 'Traditional Arabic', serif">نسخ — Noto Naskh — أبجد هوّز</button>
+        <button data-font="trad" style="font-family:'Traditional Arabic', 'Times New Roman', serif">نسخ تقليدي — أبجد هوّز</button>
+        <button data-font="majalla" style="font-family:'Sakkal Majalla', Tahoma, sans-serif">Sakkal Majalla — أبجد هوّز</button>
+        <button data-font="dubai" style="font-family:Dubai, 'Segoe UI', Tahoma, sans-serif">Dubai — أبجد هوّز</button>
+        <button data-font="mono" style="font-family:'Courier New', monospace">ثابت العرض — أبجد هوّز</button>
+        <button data-font="system" style="font-family:system-ui, -apple-system, 'Segoe UI', sans-serif">خط النظام — أبجد هوّز</button>
+      </div>
+      <p class="hint">كل زرار مكتوب بخطه، دوس وشوف الفرق. الاختيار بيتحفظ على جهازك، وكل الخطوط دي موجودة في الجهاز أصلاً فالموقع بيفضل شغال من غير نت.</p>
     </div>
     <div class="setting">
       <label>الحركة</label>
