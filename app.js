@@ -885,7 +885,8 @@
     GLOSS.forEach(function (g) {
       if (glossFilter !== 'all' && g.cat !== glossFilter) return;
       out += '<div class="gloss-card"><div class="word"><b>' + g.w + '</b>' +
-        '<span class="pron">' + (g.p || '') + '</span>' +
+        '<span style="font-family:var(--font-ar);font-size:12.5px;color:var(--muted)">' + (g.p || '') + '</span>' +
+        (g.ipa ? '<span class="pron">' + g.ipa + '</span>' : '') +
         '<button class="speak-btn" data-say="' + g.w.replace(/"/g, '&quot;') + '" aria-label="اسمع النطق">' +
         '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4.7 6.6 8H3v8h3.6L11 19.3z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>' +
         '</div><div class="ar">' + g.ar + '</div>' +
