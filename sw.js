@@ -1,5 +1,5 @@
 /* منصة الإنجليزي — عمل أوفلاين */
-var CACHE = 'en-platform-v5';
+var CACHE = 'en-platform-v6';
 var ASSETS = [
   './',
   './index.html',
@@ -7,7 +7,9 @@ var ASSETS = [
   './app.js',
   './lessons1.js',
   './lessons2.js',
-  './lessons3.js'
+  './lessons3.js',
+  './lessons4.js',
+  './data2.js'
 ];
 
 self.addEventListener('install', function (e) {
