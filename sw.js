@@ -1,5 +1,5 @@
 /* منصة الإنجليزي — عمل أوفلاين */
-var CACHE = 'en-platform-v12';
+var CACHE = 'en-platform-v13';
 var ASSETS = [
   './',
   './index.html',
