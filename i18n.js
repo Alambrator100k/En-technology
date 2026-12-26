@@ -133,6 +133,29 @@
     }
   }
 
+  function translateTextNodes(root) {
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        var p = n.parentNode;
+        if (!p) return NodeFilter.FILTER_REJECT;
+        var t = p.tagName ? p.tagName.toLowerCase() : '';
+        if (SKIP_TAGS[t]) return NodeFilter.FILTER_REJECT;
+        return hasArabic(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    var nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    for (var i = 0; i < nodes.length; i++) {
+      var raw = nodes[i].nodeValue;
+      var t = norm(raw);
+      if (!t) continue;
+      var tr = lookup(t);
+      if (!tr) continue;
+      var lead = raw.match(/^\s*/)[0], tail = raw.match(/\s*$/)[0];
+      nodes[i].nodeValue = lead + tr + tail;
+    }
+  }
+
   function translateAttrs(root) {
     var els = root.querySelectorAll('[title],[aria-label],[placeholder],[alt]');
     for (var i = 0; i < els.length; i++) {
@@ -156,6 +179,7 @@
     var found = root.querySelectorAll(CANDIDATE);
     for (var i = 0; i < found.length; i++) list.push(found[i]);
     for (var j = 0; j < list.length; j++) translateEl(list[j]);
+    translateTextNodes(root);
     translateAttrs(root);
   }
 
