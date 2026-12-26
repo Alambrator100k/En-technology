@@ -1,10 +1,12 @@
 /* منصة الإنجليزي — عمل أوفلاين */
-var CACHE = 'en-platform-v6';
+var CACHE = 'en-platform-v7';
 var ASSETS = [
   './',
   './index.html',
   './data.js',
   './app.js',
+  './i18n.js',
+  './i18n-en.js',
   './lessons1.js',
   './lessons2.js',
   './lessons3.js',
